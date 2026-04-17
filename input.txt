@@ -1,0 +1,14 @@
+a = 10.5
+b = 2
+
+c = a + b
+print(c)
+
+if c > 10:
+{
+    print("Greater than 10")
+}
+else:
+{
+    print("Less or equal to 10")
+}
