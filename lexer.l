@@ -9,7 +9,7 @@
 [0-9]+\.[0-9]+      { yylval.num = atof(yytext); return NUMBER; }
 [0-9]+              { yylval.num = atof(yytext); return NUMBER; }
 
-\"[^\"]*\"           { yylval.id = strdup(yytext); return STRING; }
+\"[^\"]*\"          { yylval.id = strdup(yytext); return STRING; }
 
 "print"             { return PRINT; }
 "if"                { return IF; }
@@ -36,7 +36,7 @@
 "}"                 { return '}'; }
 
 [ \t\r\n]+          ;
-"#".*     ;
+"#".*               ;
 
 .                   { return yytext[0]; }
 

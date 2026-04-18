@@ -7,8 +7,20 @@ print(c)
 if c > 10:
 {
     print("Greater than 10")
+    if c > 8:
+    {
+        print("Greater than 8")
+    }
+    else:
+    {
+        print("Less or equal to 8")
+    }
 }
 else:
 {
     print("Less or equal to 10")
+    if b == 2:
+    {
+        print("b is 2")
+    }
 }
