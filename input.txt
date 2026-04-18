@@ -1,26 +1,44 @@
-a = 10.5
-b = 2
+a = 25
+b = 5
+c = 10.5
 
-c = a + b
-print(c)
+sum = a + b
+diff = a - b
+mul = a * b
+div = a / b
 
-if c > 10:
+print(sum)
+print(diff)
+print(mul)
+print(div)
+
+result = a + b * c
+print(result)
+
+if result > 50:
 {
-    print("Greater than 10")
-    if c > 8:
+    print("Result is greater than 50")
+
+    if result > 100:
     {
-        print("Greater than 8")
+        print("Result is greater than 100")
     }
     else:
     {
-        print("Less or equal to 8")
+        print("Result is between 50 and 100")
     }
 }
 else:
 {
-    print("Less or equal to 10")
-    if b == 2:
+    print("Result is 50 or less")
+
+    if b == 5:
     {
-        print("b is 2")
+        print("b is exactly 5")
     }
+}
+
+if a > b:
+{
+    print("a is greater than b")
 }
